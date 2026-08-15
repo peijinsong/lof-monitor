@@ -22,12 +22,8 @@
             -webkit-text-size-adjust: 100%;
         }
 
-        .container {
-            max-width: 1400px;
-            margin: 0 auto;
-        }
+        .container { max-width: 1400px; margin: 0 auto; }
 
-        /* ===== Header ===== */
         .header {
             display: flex;
             justify-content: space-between;
@@ -41,50 +37,13 @@
             border: 1px solid #21262d;
         }
 
-        .header h2 {
-            color: #ffffff;
-            font-size: 17px;
-            white-space: nowrap;
-        }
+        .header h2 { color: #ffffff; font-size: 17px; white-space: nowrap; }
 
         .header-controls {
             display: flex;
             align-items: center;
             gap: 10px;
             flex-wrap: wrap;
-        }
-
-        .weight-box {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            background-color: #21262d;
-            padding: 5px 12px;
-            border-radius: 6px;
-            border: 1px solid #30363d;
-        }
-
-        .weight-box label {
-            font-size: 13px;
-            color: #8b949e;
-            white-space: nowrap;
-        }
-
-        .weight-box input {
-            width: 56px;
-            background-color: #0d1117;
-            border: 1px solid #30363d;
-            color: #58a6ff;
-            padding: 3px 4px;
-            border-radius: 4px;
-            text-align: center;
-            font-size: 14px;
-            font-weight: 600;
-        }
-
-        .weight-box input:focus {
-            outline: none;
-            border-color: #58a6ff;
         }
 
         .btn {
@@ -101,6 +60,13 @@
         .btn:hover { background-color: #2ea043; }
         .btn:active { background-color: #1a7f37; }
 
+        .btn-secondary {
+            background-color: #21262d;
+            border: 1px solid #30363d;
+            color: #58a6ff;
+        }
+        .btn-secondary:hover { background-color: #30363d; }
+
         .status-bar {
             font-size: 12px;
             color: #8b949e;
@@ -108,14 +74,12 @@
             text-align: right;
         }
 
-        /* ===== Fund Grid ===== */
         .fund-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
             gap: 12px;
         }
 
-        /* ===== Card ===== */
         .card {
             background-color: #161b22;
             border: 1px solid #30363d;
@@ -134,17 +98,20 @@
             border-bottom: 1px solid #21262d;
         }
 
-        .fund-name {
-            font-size: 15px;
-            font-weight: 600;
-            color: #ffffff;
-        }
+        .fund-name { font-size: 15px; font-weight: 600; color: #ffffff; }
 
-        .fund-code {
-            font-size: 12px;
-            color: #8b949e;
-            font-family: "SF Mono", Consolas, monospace;
+        .fund-code { font-size: 12px; color: #8b949e; font-family: "SF Mono", Consolas, monospace; }
+
+        .fund-type-tag {
+            font-size: 10px;
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin-left: 6px;
+            font-weight: 500;
         }
+        .tag-index { background-color: #1f6feb33; color: #58a6ff; border: 1px solid #1f6feb55; }
+        .tag-hk { background-color: #d2992233; color: #d29922; border: 1px solid #d2992255; }
+        .tag-active { background-color: #f8514933; color: #f85149; border: 1px solid #f8514955; }
 
         .card-row {
             display: flex;
@@ -154,10 +121,7 @@
             font-size: 13px;
         }
 
-        .card-label {
-            color: #8b949e;
-            white-space: nowrap;
-        }
+        .card-label { color: #8b949e; white-space: nowrap; }
 
         .card-value {
             color: #c9d1d9;
@@ -176,8 +140,8 @@
             font-size: 13px;
         }
         .nav-input:focus { outline: none; border-color: #58a6ff; }
+        .nav-auto { color: #3fb950 !important; font-style: italic; }
 
-        /* IOPV highlight box */
         .iopv-box {
             background: linear-gradient(135deg, #1c2331, #161b22);
             border: 1px solid #1f6feb;
@@ -186,19 +150,15 @@
             margin: 8px 0;
             text-align: center;
         }
-        .iopv-label {
-            font-size: 11px;
-            color: #8b949e;
-            margin-bottom: 2px;
-        }
+        .iopv-label { font-size: 11px; color: #8b949e; margin-bottom: 2px; }
         .iopv-value {
             font-size: 22px;
             font-weight: 700;
             color: #58a6ff;
             font-family: "SF Mono", Consolas, monospace;
         }
+        .iopv-src { font-size: 10px; color: #484f58; margin-top: 2px; }
 
-        /* Premium section */
         .premium-section {
             background-color: #0d1117;
             border-radius: 6px;
@@ -215,10 +175,7 @@
         }
         .premium-row:last-child { border-bottom: none; }
 
-        .premium-label {
-            font-size: 12px;
-            color: #8b949e;
-        }
+        .premium-label { font-size: 12px; color: #8b949e; }
 
         .premium-value {
             font-size: 14px;
@@ -232,34 +189,18 @@
             font-family: "SF Mono", Consolas, monospace;
         }
 
-        /* Colors: red=up/premium, green=down/discount */
         .up { color: #f85149; }
         .down { color: #3fb950; }
         .neutral { color: #c9d1d9; }
         .dim { color: #484f58; }
 
-        /* ===== Mobile ===== */
         @media (max-width: 768px) {
             body { padding: 8px; }
-            .header {
-                flex-direction: column;
-                align-items: stretch;
-                padding: 12px;
-            }
-            .header h2 {
-                text-align: center;
-                font-size: 16px;
-            }
-            .header-controls {
-                justify-content: center;
-            }
-            .status-bar {
-                text-align: center;
-            }
-            .fund-grid {
-                grid-template-columns: 1fr;
-                gap: 10px;
-            }
+            .header { flex-direction: column; align-items: stretch; padding: 12px; }
+            .header h2 { text-align: center; font-size: 16px; }
+            .header-controls { justify-content: center; }
+            .status-bar { text-align: center; }
+            .fund-grid { grid-template-columns: 1fr; gap: 10px; }
             .card { padding: 12px; }
             .fund-name { font-size: 14px; }
             .iopv-value { font-size: 20px; }
@@ -278,6 +219,7 @@
     <div class="header">
         <h2>LOF 实时折溢价监控</h2>
         <div class="header-controls">
+            <button class="btn btn-secondary" onclick="autoFetchNav()">自动获取净值</button>
             <button class="btn" onclick="fetchAllData()">刷新</button>
         </div>
         <div class="status-bar" id="status">准备就绪</div>
@@ -287,30 +229,37 @@
 </div>
 
 <script>
-    // ===== Config: 7 LOF funds with index mapping =====
+    // ===== Config: 12 funds (7 A-share index + 1 HK index + 4 active) =====
     var lofConfig = [
-        { code: '161024', name: '富国军工LOF',   indexCode: '399967', indexName: '中证军工',     indexSuffix: '.SZ' },
-        { code: '163115', name: '申万军工LOF',   indexCode: '399967', indexName: '中证军工',     indexSuffix: '.SZ' },
-        { code: '163113', name: '申万证券LOF',   indexCode: '399707', indexName: '中证全指证券', indexSuffix: '.SZ' },
-        { code: '163114', name: '申万环保LOF',   indexCode: '000827', indexName: '中证环保',     indexSuffix: '.SH' },
-        { code: '160222', name: '国泰食品LOF',   indexCode: '399396', indexName: '国证食品',     indexSuffix: '.SZ' },
-        { code: '160631', name: '银行指基LOF',   indexCode: '399986', indexName: '中证银行',     indexSuffix: '.SZ' },
-        { code: '160706', name: '嘉实沪深300',   indexCode: '000300', indexName: '沪深300',      indexSuffix: '.SH' }
+        // A-share index LOFs
+        { code: '161024', name: '富国军工LOF',   fundType: 'index_a', indexCode: '399967', indexName: '中证军工' },
+        { code: '163115', name: '申万军工LOF',   fundType: 'index_a', indexCode: '399967', indexName: '中证军工' },
+        { code: '163113', name: '申万证券LOF',   fundType: 'index_a', indexCode: '399707', indexName: '中证全指证券' },
+        { code: '163114', name: '申万环保LOF',   fundType: 'index_a', indexCode: '000827', indexName: '中证环保' },
+        { code: '160222', name: '国泰食品LOF',   fundType: 'index_a', indexCode: '399396', indexName: '国证食品' },
+        { code: '160631', name: '银行指基LOF',   fundType: 'index_a', indexCode: '399986', indexName: '中证银行' },
+        { code: '160706', name: '嘉实沪深300',   fundType: 'index_a', indexCode: '000300', indexName: '沪深300' },
+        // H-share index LOF (tracks Hang Seng China Enterprises Index)
+        { code: '161831', name: '银华恒生国企',  fundType: 'index_hk', indexCode: 'HSCEI', indexName: '恒生国企指数' },
+        // Active funds (no tracking index, use Tencent getSsgz estimate)
+        { code: '169101', name: '东方红睿丰',    fundType: 'active' },
+        { code: '161005', name: '富国天惠',      fundType: 'active' },
+        { code: '163402', name: '兴全趋势',      fundType: 'active' },
+        { code: '160505', name: '博时主题',      fundType: 'active' }
     ];
 
     // ===== State =====
-    var marketData = {};
+    var marketData = {};      // index + LOF on-market price data
+    var fundNavData = {};     // fund yesterday NAV (from jj interface)
+    var activeEstData = {};   // active fund real-time estimate (from getSsgz)
     var REFRESH_INTERVAL = 5000;
     var refreshTimer = null;
 
-    // ===== Sina API prefix helper =====
+    // ===== Prefix helper: sh/sz for A-share, hk for HK indices =====
     function getPrefix(code) {
-        // Shanghai: 000xxx, 5xxxxx, 6xxxxx, 9xxxxx
-        // Shenzhen: 1xxxxx, 2xxxxx, 3xxxxx
+        if (code === 'HSCEI' || code === 'HSI' || code === 'HSTECH') return 'hk';
         var first = code.charAt(0);
-        if (first === '0' || first === '5' || first === '6' || first === '9') {
-            return 'sh';
-        }
+        if (first === '0' || first === '5' || first === '6' || first === '9') return 'sh';
         return 'sz';
     }
 
@@ -328,6 +277,32 @@
         try { return localStorage.getItem('lof_weight_' + code); } catch(e) { return null; }
     }
 
+    // ===== JSONP helper (for getSsgz interface which may lack CORS) =====
+    function jsonpFetch(url, timeout) {
+        return new Promise(function(resolve, reject) {
+            var cbName = 'jsonp_cb_' + Date.now() + '_' + Math.floor(Math.random() * 100000);
+            var script = document.createElement('script');
+            var timer = null;
+            var done = false;
+
+            function cleanup() {
+                if (done) return;
+                done = true;
+                clearTimeout(timer);
+                try { delete window[cbName]; } catch(e) { window[cbName] = undefined; }
+                if (script.parentNode) script.parentNode.removeChild(script);
+            }
+
+            window[cbName] = function(data) { cleanup(); resolve(data); };
+            script.onerror = function() { cleanup(); reject(new Error('JSONP error')); };
+            timer = setTimeout(function() { cleanup(); reject(new Error('JSONP timeout')); }, timeout || 4000);
+
+            var sep = url.indexOf('?') >= 0 ? '&' : '?';
+            script.src = url + sep + 'jsonvar=' + cbName;
+            document.body.appendChild(script);
+        });
+    }
+
     // ===== Render fund cards =====
     function renderCards() {
         var grid = document.getElementById('fundGrid');
@@ -340,16 +315,24 @@
             card.className = 'card';
             card.id = 'card_' + fund.code;
 
-            card.innerHTML =
+            // Type tag
+            var typeTag = '';
+            var typeLabel = '';
+            if (fund.fundType === 'index_a') { typeTag = 'tag-index'; typeLabel = 'A股指数'; }
+            else if (fund.fundType === 'index_hk') { typeTag = 'tag-hk'; typeLabel = 'H股指数'; }
+            else if (fund.fundType === 'active') { typeTag = 'tag-active'; typeLabel = '主动型'; }
+
+            var html =
                 '<div class="card-header">' +
-                    '<span class="fund-name">' + fund.name + '</span>' +
+                    '<span><span class="fund-name">' + fund.name + '</span>' +
+                    '<span class="fund-type-tag ' + typeTag + '">' + typeLabel + '</span></span>' +
                     '<span class="fund-code">' + fund.code + '</span>' +
                 '</div>' +
 
                 '<div class="card-row">' +
                     '<span class="card-label">昨净值</span>' +
                     '<input type="number" class="nav-input" id="nav_' + fund.code + '" ' +
-                           'value="' + savedNav + '" step="0.0001" placeholder="输入" ' +
+                           'value="' + savedNav + '" step="0.0001" placeholder="输入/自动" ' +
                            'onchange="onNavChange(\'' + fund.code + '\')" ' +
                            'oninput="onNavChange(\'' + fund.code + '\')">' +
                 '</div>' +
@@ -360,35 +343,47 @@
                            'value="' + savedWeight + '" step="0.01" min="0" max="1" ' +
                            'onchange="onWeightChange(\'' + fund.code + '\')" ' +
                            'oninput="onWeightChange(\'' + fund.code + '\')">' +
-                '</div>' +
+                '</div>';
 
-                '<div class="card-row">' +
-                    '<span class="card-label">跟踪指数</span>' +
-                    '<span class="card-value" id="idx_name_' + fund.code + '">' +
-                        fund.indexName + ' ' + fund.indexCode + fund.indexSuffix +
-                    '</span>' +
-                '</div>' +
+            // Index-type funds: show tracking index + index change
+            if (fund.fundType === 'index_a' || fund.fundType === 'index_hk') {
+                html +=
+                    '<div class="card-row">' +
+                        '<span class="card-label">跟踪指数</span>' +
+                        '<span class="card-value" id="idx_name_' + fund.code + '">' +
+                            fund.indexName + ' ' + fund.indexCode +
+                        '</span>' +
+                    '</div>' +
+                    '<div class="card-row">' +
+                        '<span class="card-label">指数涨幅</span>' +
+                        '<span class="card-value dim" id="idx_chg_' + fund.code + '">--</span>' +
+                    '</div>';
+            }
 
-                '<div class="card-row">' +
-                    '<span class="card-label">指数涨幅</span>' +
-                    '<span class="card-value dim" id="idx_chg_' + fund.code + '">--</span>' +
-                '</div>' +
+            // Active funds: show estimate change instead of index
+            if (fund.fundType === 'active') {
+                html +=
+                    '<div class="card-row">' +
+                        '<span class="card-label">估算涨跌</span>' +
+                        '<span class="card-value dim" id="est_chg_' + fund.code + '">--</span>' +
+                    '</div>';
+            }
 
+            // Common: price, change, IOPV, premium
+            html +=
                 '<div class="card-row">' +
                     '<span class="card-label">最新价</span>' +
                     '<span class="card-value dim" id="price_' + fund.code + '">--</span>' +
                 '</div>' +
-
                 '<div class="card-row">' +
                     '<span class="card-label">涨跌幅</span>' +
                     '<span class="card-value dim" id="price_chg_' + fund.code + '">--</span>' +
                 '</div>' +
-
                 '<div class="iopv-box">' +
                     '<div class="iopv-label">拟合 IOPV 估值</div>' +
                     '<div class="iopv-value" id="iopv_' + fund.code + '">--</div>' +
+                    '<div class="iopv-src" id="iopv_src_' + fund.code + '">--</div>' +
                 '</div>' +
-
                 '<div class="premium-section">' +
                     '<div class="premium-row">' +
                         '<span class="premium-label">卖一 / 量</span>' +
@@ -408,6 +403,7 @@
                     '</div>' +
                 '</div>';
 
+            card.innerHTML = html;
             grid.appendChild(card);
         });
     }
@@ -424,41 +420,25 @@
         var weight = parseFloat(document.getElementById('weight_' + fundCode).value);
         if (isNaN(weight) || weight <= 0) weight = 0.90;
 
-        // --- Index change % ---
-        var idxData = marketData[fund.indexCode];
-        var idxChgPct = null;
-        if (idxData && idxData.changePct !== null) {
-            idxChgPct = idxData.changePct;
-            var idxChgElem = document.getElementById('idx_chg_' + fundCode);
-            if (idxChgElem) {
-                idxChgElem.innerText = (idxChgPct >= 0 ? '+' : '') + idxChgPct.toFixed(2) + '%';
-                idxChgElem.className = 'card-value ' + (idxChgPct >= 0 ? 'up' : 'down');
-            }
-        }
-
-        // --- Fund price & change ---
         var fundData = marketData[fundCode];
+
+        // --- Fund price & change display ---
         if (fundData) {
             if (fundData.price !== null && !isNaN(fundData.price)) {
                 var priceElem = document.getElementById('price_' + fundCode);
                 priceElem.innerText = fundData.price.toFixed(3);
                 priceElem.className = 'card-value neutral';
             }
-
             if (fundData.changePct !== null && !isNaN(fundData.changePct)) {
                 var chgElem = document.getElementById('price_chg_' + fundCode);
                 chgElem.innerText = (fundData.changePct >= 0 ? '+' : '') + fundData.changePct.toFixed(2) + '%';
                 chgElem.className = 'card-value ' + (fundData.changePct >= 0 ? 'up' : 'down');
             }
-
-            // Sell-1 display
             if (fundData.sell1Price !== null && fundData.sell1Vol !== null) {
                 var sell1Elem = document.getElementById('sell1_' + fundCode);
                 sell1Elem.innerText = fundData.sell1Price.toFixed(3) + ' x ' + fundData.sell1Vol;
                 sell1Elem.className = 'price-vol neutral';
             }
-
-            // Buy-1 display
             if (fundData.buy1Price !== null && fundData.buy1Vol !== null) {
                 var buy1Elem = document.getElementById('buy1_' + fundCode);
                 buy1Elem.innerText = fundData.buy1Price.toFixed(3) + ' x ' + fundData.buy1Vol;
@@ -466,147 +446,169 @@
             }
         }
 
-        // --- IOPV calculation ---
-        // Formula: IOPV = last_nav * (1 + (index_change_pct / 100) * weight)
-        if (navInput && navInput > 0 && idxChgPct !== null) {
-            var iopv = navInput * (1 + (idxChgPct / 100) * weight);
-            document.getElementById('iopv_' + fundCode).innerText = iopv.toFixed(4);
+        // --- IOPV calculation based on fund type ---
+        var iopv = null;
+        var iopvSource = '--';
 
-            // --- Premium rates ---
-            if (fundData) {
-                // Sell-1 premium: (sell1_price - IOPV) / IOPV * 100%
-                if (fundData.sell1Price !== null && fundData.sell1Price > 0 && iopv > 0) {
-                    var sellPrem = ((fundData.sell1Price - iopv) / iopv) * 100;
-                    var sellElem = document.getElementById('sell_prem_' + fundCode);
-                    sellElem.innerText = (sellPrem >= 0 ? '+' : '') + sellPrem.toFixed(2) + '%';
-                    sellElem.className = 'premium-value ' + (sellPrem >= 0 ? 'up' : 'down');
-                }
+        if (fund.fundType === 'index_a' || fund.fundType === 'index_hk') {
+            // Index-based fitted IOPV
+            var idxData = marketData[fund.indexCode];
+            if (idxData && idxData.changePct !== null && navInput > 0) {
+                iopv = navInput * (1 + (idxData.changePct / 100) * weight);
+                iopvSource = fund.fundType === 'index_hk' ? '港股指数拟合' : 'A股指数拟合';
 
-                // Buy-1 premium: (buy1_price - IOPV) / IOPV * 100%
-                if (fundData.buy1Price !== null && fundData.buy1Price > 0 && iopv > 0) {
-                    var buyPrem = ((fundData.buy1Price - iopv) / iopv) * 100;
-                    var buyElem = document.getElementById('buy_prem_' + fundCode);
-                    buyElem.innerText = (buyPrem >= 0 ? '+' : '') + buyPrem.toFixed(2) + '%';
-                    buyElem.className = 'premium-value ' + (buyPrem >= 0 ? 'up' : 'down');
+                var idxChgElem = document.getElementById('idx_chg_' + fundCode);
+                if (idxChgElem) {
+                    idxChgElem.innerText = (idxData.changePct >= 0 ? '+' : '') + idxData.changePct.toFixed(2) + '%';
+                    idxChgElem.className = 'card-value ' + (idxData.changePct >= 0 ? 'up' : 'down');
                 }
+            }
+        } else if (fund.fundType === 'active') {
+            // Active fund: use Tencent getSsgz real-time estimate
+            var estData = activeEstData[fundCode];
+            if (estData && estData.estimate) {
+                iopv = estData.estimate;
+                iopvSource = '腾讯实时估值';
+
+                if (estData.estimatePct !== null) {
+                    var estChgElem = document.getElementById('est_chg_' + fundCode);
+                    if (estChgElem) {
+                        estChgElem.innerText = (estData.estimatePct >= 0 ? '+' : '') + estData.estimatePct.toFixed(2) + '%';
+                        estChgElem.className = 'card-value ' + (estData.estimatePct >= 0 ? 'up' : 'down');
+                    }
+                }
+            } else {
+                // Non-trading hours or estimate unavailable: fallback to yesterday NAV
+                iopvSource = '非交易时间(用昨净值)';
+                if (navInput > 0) iopv = navInput;
+            }
+        }
+
+        // Display IOPV
+        var iopvElem = document.getElementById('iopv_' + fundCode);
+        if (iopvElem) {
+            iopvElem.innerText = iopv !== null ? iopv.toFixed(4) : '--';
+        }
+        var srcElem = document.getElementById('iopv_src_' + fundCode);
+        if (srcElem) {
+            srcElem.innerText = iopvSource;
+        }
+
+        // --- Premium rates ---
+        if (iopv !== null && iopv > 0 && fundData) {
+            if (fundData.sell1Price !== null && fundData.sell1Price > 0) {
+                var sellPrem = ((fundData.sell1Price - iopv) / iopv) * 100;
+                var sellElem = document.getElementById('sell_prem_' + fundCode);
+                sellElem.innerText = (sellPrem >= 0 ? '+' : '') + sellPrem.toFixed(2) + '%';
+                sellElem.className = 'premium-value ' + (sellPrem >= 0 ? 'up' : 'down');
+            }
+            if (fundData.buy1Price !== null && fundData.buy1Price > 0) {
+                var buyPrem = ((fundData.buy1Price - iopv) / iopv) * 100;
+                var buyElem = document.getElementById('buy_prem_' + fundCode);
+                buyElem.innerText = (buyPrem >= 0 ? '+' : '') + buyPrem.toFixed(2) + '%';
+                buyElem.className = 'premium-value ' + (buyPrem >= 0 ? 'up' : 'down');
             }
         }
     }
 
-    // ===== NAV input change handler =====
+    // ===== Input handlers =====
     function onNavChange(code) {
         var val = document.getElementById('nav_' + code).value;
         saveNav(code, val);
+        // Remove auto-style when user edits manually
+        document.getElementById('nav_' + code).classList.remove('nav-auto');
         recalculate(code);
     }
 
-    // ===== Weight input change handler =====
     function onWeightChange(code) {
         var val = document.getElementById('weight_' + code).value;
         saveWeight(code, val);
         recalculate(code);
     }
 
-    // ===== Fetch all data from Tencent API =====
-    async function fetchAllData() {
+    // ===== Auto-fetch yesterday NAV from jj interface =====
+    function autoFetchNav() {
+        var codes = lofConfig.map(function(f) { return 'jj' + f.code; });
+        var url = 'https://qt.gtimg.cn/q=' + codes.join(',');
         var status = document.getElementById('status');
-        status.innerText = '正在获取数据...';
+        status.innerText = '获取净值中...';
 
-        // Build query list: unique indices + all funds
-        var uniqueIndices = [];
-        var seen = {};
-        lofConfig.forEach(function(f) {
-            if (!seen[f.indexCode]) {
-                seen[f.indexCode] = true;
-                uniqueIndices.push(f.indexCode);
-            }
-        });
-
-        var queryParts = [];
-        uniqueIndices.forEach(function(code) {
-            queryParts.push(getPrefix(code) + code);
-        });
-        lofConfig.forEach(function(f) {
-            queryParts.push('sz' + f.code);
-        });
-
-        var queryStr = queryParts.join(',');
-        var tencentUrl = 'https://qt.gtimg.cn/q=' + queryStr;
-
-        // Try direct fetch first, then proxy fallback
-        var sources = [
-            tencentUrl,
-            'https://api.allorigins.win/raw?url=' + encodeURIComponent(tencentUrl),
-            'https://api.allorigins.win/get?url=' + encodeURIComponent(tencentUrl)
-        ];
-
-        for (var s = 0; s < sources.length; s++) {
-            try {
-                var response = await fetch(sources[s]);
-                var text = null;
-
-                if (s === 2) {
-                    // allorigins /get returns JSON wrapper
-                    var data = await response.json();
-                    text = data.contents;
-                } else {
-                    text = await response.text();
+        fetch(url).then(function(resp) { return resp.text(); }).then(function(text) {
+            parseFundNavData(text);
+            lofConfig.forEach(function(fund) {
+                var navInfo = fundNavData[fund.code];
+                if (navInfo && navInfo.yNav) {
+                    var input = document.getElementById('nav_' + fund.code);
+                    input.value = navInfo.yNav;
+                    input.classList.add('nav-auto');
+                    saveNav(fund.code, navInfo.yNav);
                 }
-
-                if (!text || text.length < 10) throw new Error('Empty response');
-
-                parseTencentData(text);
-                status.innerText = '已更新: ' + new Date().toLocaleTimeString();
-                lofConfig.forEach(function(fund) { recalculate(fund.code); });
-                return;
-
-            } catch (error) {
-                console.error('Source ' + s + ' failed:', error);
-            }
-        }
-
-        status.innerText = '获取失败, 下次自动重试';
+            });
+            status.innerText = '净值已自动获取: ' + new Date().toLocaleTimeString();
+            lofConfig.forEach(function(fund) { recalculate(fund.code); });
+        }).catch(function(e) {
+            console.error('autoFetchNav error:', e);
+            status.innerText = '净值获取失败, 请重试';
+        });
     }
 
-    // ===== Parse Tencent response text =====
-    // Tencent format: v_sh000300="1~name~code~price~...~";
-    // Separator: ~   Key format: v_XXXXXX
-    function parseTencentData(text) {
-        // Handle escaped tilde if present
-        text = text.replace(/\\~/g, '~');
+    // ===== Parse jj (fund NAV) data from Tencent response =====
+    function parseFundNavData(text) {
+        var lines = text.split(';');
+        lines.forEach(function(line) {
+            line = line.trim();
+            if (!line || line.indexOf('=') < 0) return;
+            // jj format: v_jj161005="161005~name~0~0~~yNav~ljjz~ratio~date~"
+            if (line.indexOf('v_jj') < 0) return;
 
+            var eqIdx = line.indexOf('=');
+            var content = line.substring(eqIdx + 1).replace(/"/g, '').trim();
+            if (!content) return;
+
+            var values = content.split('~');
+            if (values.length < 6) return;
+
+            var code = values[0];
+            var yNav = parseFloat(values[5]);
+
+            if (code && !isNaN(yNav) && yNav > 0) {
+                fundNavData[code] = {
+                    name: values[1],
+                    yNav: yNav,
+                    ljjz: parseFloat(values[6]) || null,
+                    date: values[8] || ''
+                };
+            }
+        });
+    }
+
+    // ===== Parse Tencent stock/index quote data =====
+    function parseTencentData(text) {
+        text = text.replace(/\\~/g, '~');
         var lines = text.split(';');
 
         lines.forEach(function(line) {
             line = line.trim();
             if (!line || line.indexOf('=') < 0) return;
+            // Skip jj lines (handled by parseFundNavData)
+            if (line.indexOf('v_jj') >= 0) return;
 
             var eqIdx = line.indexOf('=');
-            var key = line.substring(0, eqIdx).trim();
             var content = line.substring(eqIdx + 1).replace(/"/g, '').trim();
-
             if (!content) return;
 
             var values = content.split('~');
             if (values.length < 5) return;
 
-            // Tencent fields:
-            // [0]=market, [1]=name, [2]=code, [3]=current, [4]=prevClose,
-            // [5]=open, [6]=volume, [7]=bidVol, [8]=askVol,
-            // [9]=buy1Price, [10]=buy1Vol, ... [19]=sell1Price, [20]=sell1Vol,
-            // [31]=changeAmt, [32]=changePct
             var code = values[2];
             var name = values[1];
             var current = parseFloat(values[3]);
             var prevClose = parseFloat(values[4]);
 
-            // Use position [32] for change pct, fallback to manual calc
             var changePct = null;
             if (values.length > 32) {
                 var pctVal = parseFloat(values[32]);
-                if (!isNaN(pctVal)) {
-                    changePct = pctVal;
-                }
+                if (!isNaN(pctVal)) changePct = pctVal;
             }
             if (changePct === null && prevClose > 0 && !isNaN(current)) {
                 changePct = ((current - prevClose) / prevClose) * 100;
@@ -620,24 +622,17 @@
 
             if (isIndex) {
                 marketData[code] = {
-                    name: name,
-                    current: current,
-                    prevClose: prevClose,
-                    changePct: changePct
+                    name: name, current: current, prevClose: prevClose, changePct: changePct
                 };
             } else {
-                // Fund data: buy1/sell1 from Tencent fields
-                // [9]=buy1Price, [10]=buy1Vol, [19]=sell1Price, [20]=sell1Vol
+                // Fund on-market price: buy1/sell1 from Tencent fields
                 var buy1Price = parseFloat(values[9]);
                 var buy1Vol = parseFloat(values[10]);
                 var sell1Price = parseFloat(values[19]);
                 var sell1Vol = parseFloat(values[20]);
 
                 marketData[code] = {
-                    name: name,
-                    price: current,
-                    prevClose: prevClose,
-                    changePct: changePct,
+                    name: name, price: current, prevClose: prevClose, changePct: changePct,
                     buy1Price: !isNaN(buy1Price) && buy1Price > 0 ? buy1Price : null,
                     sell1Price: !isNaN(sell1Price) && sell1Price > 0 ? sell1Price : null,
                     buy1Vol: !isNaN(buy1Vol) ? buy1Vol : null,
@@ -647,15 +642,122 @@
         });
     }
 
+    // ===== Fetch active fund real-time estimate via getSsgz (JSONP) =====
+    function fetchActiveEstimate(code) {
+        var url = 'https://web.ifzq.gtimg.cn/fund/newfund/fundSsgz/getSsgz?app=web&symbol=jj' + code;
+        return jsonpFetch(url, 4000).then(function(data) {
+            var est = parseEstimateData(data);
+            activeEstData[code] = est;
+        }).catch(function(e) {
+            // Non-trading hours or network error: mark as unavailable
+            activeEstData[code] = null;
+        });
+    }
+
+    // ===== Parse getSsgz estimate response (flexible field mapping) =====
+    function parseEstimateData(resp) {
+        if (!resp || resp.code !== 0 || !resp.data) return null;
+        var d = resp.data;
+        // Data may be array or object
+        if (Array.isArray(d) && d.length > 0) d = d[0];
+        if (!d || typeof d !== 'object') return null;
+
+        // Try various field names (Tencent may change schema)
+        var gsz = d.gsz || d.estimate || d.gsz1 || d.value || d.price;
+        var gszzl = d.gszzl || d.gszzl1 || d.estimatePct || d.pct || d.growth;
+        var yprice = d.yprice || d.dwjz || d.yesterdayDwjz || d.yNav;
+        var gztime = d.gztime || d.estimateTime || d.time || d.date;
+
+        if (gsz) {
+            var estVal = parseFloat(gsz);
+            if (!isNaN(estVal) && estVal > 0) {
+                return {
+                    estimate: estVal,
+                    estimatePct: gszzl ? parseFloat(gszzl) : null,
+                    yNav: yprice ? parseFloat(yprice) : null,
+                    time: gztime
+                };
+            }
+        }
+        return null;
+    }
+
+    // ===== Fetch all data: indices + fund prices + fund NAV + active estimates =====
+    async function fetchAllData() {
+        var status = document.getElementById('status');
+        status.innerText = '获取数据中...';
+
+        // 1. Build query: unique indices + all fund on-market prices + all fund NAV
+        var indexFunds = lofConfig.filter(function(f) {
+            return f.fundType === 'index_a' || f.fundType === 'index_hk';
+        });
+        var uniqueIndices = [];
+        var seen = {};
+        indexFunds.forEach(function(f) {
+            if (!seen[f.indexCode]) { seen[f.indexCode] = true; uniqueIndices.push(f.indexCode); }
+        });
+
+        var queryParts = [];
+        uniqueIndices.forEach(function(code) { queryParts.push(getPrefix(code) + code); });
+        lofConfig.forEach(function(f) { queryParts.push('sz' + f.code); });
+        lofConfig.forEach(function(f) { queryParts.push('jj' + f.code); });
+
+        var queryStr = queryParts.join(',');
+        var tencentUrl = 'https://qt.gtimg.cn/q=' + queryStr;
+
+        // Try direct fetch then proxy fallback
+        var sources = [
+            tencentUrl,
+            'https://api.allorigins.win/raw?url=' + encodeURIComponent(tencentUrl)
+        ];
+
+        var dataFetched = false;
+        for (var s = 0; s < sources.length; s++) {
+            try {
+                var response = await fetch(sources[s]);
+                var text = await response.text();
+                if (!text || text.length < 10) throw new Error('Empty response');
+                parseTencentData(text);
+                parseFundNavData(text);
+                dataFetched = true;
+                break;
+            } catch (error) {
+                console.error('Source ' + s + ' failed:', error);
+            }
+        }
+
+        // 2. Fetch active fund estimates (parallel JSONP)
+        var activeFunds = lofConfig.filter(function(f) { return f.fundType === 'active'; });
+        var estPromises = activeFunds.map(function(f) { return fetchActiveEstimate(f.code); });
+        await Promise.all(estPromises);
+
+        // 3. Auto-fill NAV if empty
+        lofConfig.forEach(function(fund) {
+            var navInput = document.getElementById('nav_' + fund.code);
+            if (navInput && (!navInput.value || navInput.value === '')) {
+                var navInfo = fundNavData[fund.code];
+                if (navInfo && navInfo.yNav) {
+                    navInput.value = navInfo.yNav;
+                    navInput.classList.add('nav-auto');
+                    saveNav(fund.code, navInfo.yNav);
+                }
+            }
+        });
+
+        // 4. Recalculate all funds
+        lofConfig.forEach(function(fund) { recalculate(fund.code); });
+
+        if (dataFetched) {
+            status.innerText = '已更新: ' + new Date().toLocaleTimeString();
+        } else {
+            status.innerText = '获取失败, 下次自动重试';
+        }
+    }
+
     // ===== Init =====
     window.onload = function() {
-        // Render cards (loads saved nav + weight per fund from localStorage)
         renderCards();
-
-        // Initial fetch
         fetchAllData();
-
-        // Auto-refresh every 5 seconds
         refreshTimer = setInterval(fetchAllData, REFRESH_INTERVAL);
 
         // Register Service Worker for PWA
